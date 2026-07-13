@@ -114,3 +114,55 @@ form.addEventListener("submit", (e) => {
 
     form.reset();
 });
+const btn = document.querySelector(".btn");
+
+btn.addEventListener("click", function () {
+    alert("به بخش نمونه کارهای من خوش آمدید 🚀");
+});
+const colorBtn = document.getElementById("colorBtn");
+
+const colors = [
+    "#0f172a",
+    "#1abc9c",
+    "#3498db",
+    "#9b59b6",
+    "#e74c3c",
+    "#f39c12",
+    "#2ecc71",
+    "#34495e"
+];
+
+let index = 0;
+
+colorBtn.addEventListener("click", function () {
+
+    document.body.style.background = colors[index];
+
+    index++;
+
+    if (index >= colors.length) {
+        index = 0;
+    }
+
+});
+const slider = document.getElementById("slider");
+
+const sliderImages = [
+    "project1.jpg",
+    "project2.jpg",
+    "project3.jpg"
+];
+
+let current = 0;
+
+setInterval(function () {
+
+    current++;
+
+    if (current >= sliderImages.length) {
+        current = 0;
+    }
+
+    slider.src = sliderImages[current];
+
+}, 3000);
